@@ -1,0 +1,60 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Client {
+  id        String   @id @default(cuid())
+  name      String?
+  phone     String?
+  qrCode    String   @unique
+  points    Int      @default(0)
+  createdAt DateTime @default(now())
+  visits    Visit[]
+  redemptions BonusRedemption[]
+}
+
+model BarberService {
+  id     String  @id @default(cuid())
+  name   String  @unique
+  points Int
+  visits Visit[]
+}
+
+model Visit {
+  id          String   @id @default(cuid())
+  clientId    String
+  serviceId   String
+  earnedPoint Int
+  createdAt   DateTime @default(now())
+  client      Client   @relation(fields: [clientId], references: [id])
+  service BarberService @relation(fields: [serviceId], references: [id])
+}
+
+model Barber {
+  id        String   @id @default(cuid())
+  username  String   @unique
+  password  String
+  createdAt DateTime @default(now())
+}
+model BonusItem {
+  id             String            @id @default(cuid())
+  title          String
+  description    String?
+  imageUrl       String?
+  pointsRequired Int
+  createdAt      DateTime          @default(now())
+  redemptions    BonusRedemption[]
+}
+
+model BonusRedemption {
+  id          String    @id @default(cuid())
+  clientId    String
+  bonusItemId String
+  createdAt   DateTime  @default(now())
+  client      Client    @relation(fields: [clientId], references: [id], onDelete: Cascade)
+  bonusItem   BonusItem @relation(fields: [bonusItemId], references: [id], onDelete: Cascade)
+}
