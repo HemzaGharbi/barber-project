@@ -5,7 +5,6 @@ import { useRouter } from "next/navigation";
 import { api } from "@/lib/api";
 import { getClient, getToken, saveClient } from "@/lib/auth";
 import { Client } from "@/lib/types";
-import Image from "next/image";
 
 export default function PointsPage() {
   const router = useRouter();
@@ -43,16 +42,7 @@ export default function PointsPage() {
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen gap-6 p-6">
-      <div className="absolute inset-0 -z-10">
-        <Image
-          src="/images/ost.webp"
-          alt="object-cover ✂️"
-          fill
-          className="object-cover w-full opacity-92"
-          priority
-        />
-        <div className="absolute inset-0 bg-black/50"></div>
-      </div>
+     
 
       <div className="bg-gray-100 rounded-2xl p-8 flex flex-col items-center gap-2 w-full max-w-sm">
         <h1 className="text-3xl font-bold">

@@ -10,12 +10,12 @@ export default function Navbar() {
 
   const menuItems = [
     { name: "Home", href: "/" },
-    { name: "Visits", href: "/visit" },
-    { name: "Neu kunden registrieren", href: "/register" },
-    { name: "Kunke Anmeldung", href: "/login" },
+    { name: "Registrieren", href: "/register" },
+    { name: "Anmelden", href: "/login" },
     { name: "Kunde Profile", href: "/points" },
-    { name: "Bonus ", href: "/bonus" },
-    { name: "Barber Login", href: "/barber-login" },
+    { name: "Prämien 🎁", href: "/bonus" },
+    { name: "Barber Anmeldung", href: "/barber-login" },
+    { name: "Besuche", href: "/visit" },
   ];
 
   return (

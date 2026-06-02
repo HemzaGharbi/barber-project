@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { api } from "@/lib/api";
@@ -127,18 +126,7 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center px-4 py-12 text-stone-200 ">
-      <div className="absolute inset-0 -z-10">
-        <Image
-          src="/images/ost.webp"
-          alt="object-cover ✂️"
-          fill
-          className="object-cover w-full opacity-92"
-          priority
-        />
-        <div className="absolute inset-0 bg-black/50"></div>
-      </div>
-
+    <div className="flex min-h-screen items-center justify-center px-4 py-12 text-stone-200  ">
       <div id="hidden-reader" className="hidden" />
 
       <div className="w-full max-w-md rounded-2xl border p-6 shadow-xl backdrop-blur-lg sm:p-8">

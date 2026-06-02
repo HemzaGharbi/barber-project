@@ -40,7 +40,6 @@ export default function VisitPage() {
   const handleAddVisit = async () => {
     if (!selected) return setError("Service auswählen");
 
-    
     const clientId =
       localStorage.getItem("currentClientId") ||
       localStorage.getItem("currentClientQr");

@@ -18,31 +18,31 @@ const BONUS_ITEMS: BonusItem[] = [
     id: "1",
     title: "Gratis Volume Powder",
     pointsRequired: 30,
-    imageUrl: "/images/powder-02.jpg",
+    imageUrl: "/images/powder-02.webp",
   },
   {
     id: "2",
     title: "Gratis Gum Gel",
     pointsRequired: 50,
-    imageUrl: "/images/gum.jpg",
+    imageUrl: "/images/gum1.webp",
   },
   {
     id: "3",
     title: "Gratis Wet Wax Styling",
     pointsRequired: 70,
-    imageUrl: "/images/wet.jpg",
+    imageUrl: "/images/wet.webp",
   },
   {
     id: "4",
     title: "Gratis Barber Cologne",
     pointsRequired: 80,
-    imageUrl: "/images/cologne.jpg",
+    imageUrl: "/images/cologne-02.webp",
   },
   {
     id: "5",
     title: "Gratis Gold Styling Spray",
     pointsRequired: 70,
-    imageUrl: "/images/styling.webp",
+    imageUrl: "/images/styling (1).webp",
   },
   {
     id: "6",
@@ -98,7 +98,6 @@ export default function BonusPage() {
 
   return (
     <div className="w-full max-w-4xl mx-auto flex flex-col gap-6 text-stone-200 pb-10">
-      {/* Header */}
       <div className="flex items-center justify-between border-b border-stone-800 pb-4">
         <button
           onClick={() => router.back()}
@@ -112,7 +111,6 @@ export default function BonusPage() {
         <div className="w-20" />
       </div>
 
-      {/* رسائل */}
       {error && (
         <div className="rounded-xl border border-red-900/40 bg-red-950/30 p-3 text-center text-xs font-medium text-red-400">
           {error}
@@ -124,7 +122,6 @@ export default function BonusPage() {
         </div>
       )}
 
-      {/* البونوسات */}
       {BONUS_ITEMS.length === 0 ? (
         <p className="text-center text-stone-500 mt-10">
           Noch keine Prämien verfügbar.

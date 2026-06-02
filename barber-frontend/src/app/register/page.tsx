@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { api } from "@/lib/api";
 import { Html5Qrcode } from "html5-qrcode";
 import Link from "next/link";
-import Image from "next/image";
+
 
 export default function RegisterPage() {
   const router = useRouter();
@@ -120,16 +120,6 @@ export default function RegisterPage() {
 
   return (
     <div className="flex min-h-screen items-center justify-center px-4 py-12 text-stone-200">
-      <div className="absolute inset-0 -z-10">
-        <Image
-          src="/images/ost.webp"
-          alt="object-cover ✂️"
-          fill
-          className="object-cover w-full opacity-92"
-          priority
-        />
-        <div className="absolute inset-0 bg-black/50"></div>
-      </div>
       <div id="hidden-reader" className="hidden" />
 
       <div className="w-full max-w-md rounded-2xl border  p-6 shadow-xl backdrop-blur-md sm:p-8">
@@ -141,8 +131,6 @@ export default function RegisterPage() {
             Scanne einen QR-Code oder lade ein Dokument hoch, um fortzufahren.
           </p>
         </div>
-
-        
 
         <div className="space-y-5">
           {/* Input Name */}
