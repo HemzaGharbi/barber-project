@@ -48,7 +48,7 @@ const BONUS_ITEMS: BonusItem[] = [
     id: "6",
     title: "Gratis VIP Haarschnitt",
     pointsRequired: 100,
-    imageUrl: "/images/haare.png",
+    imageUrl: "/images/icon.png",
   },
 ];
 export default function BonusPage() {
