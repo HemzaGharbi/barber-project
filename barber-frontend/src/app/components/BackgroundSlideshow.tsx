@@ -27,7 +27,7 @@ export default function BackgroundSlideshow() {
             src={src}
             alt="background"
             fill
-            className="object-contain"
+            className="object-cover"
             priority={i === 0}
             sizes="100vw"
           />
