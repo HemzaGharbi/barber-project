@@ -24,7 +24,7 @@ export default function Home() {
             Prämien 🎁
           </Link>
         </div>
-        <nav className="z-10 w-full text-2xl text-pink-400 not-last-of-type:border-t border-stone-700 pt-4 pb-2 flex flex-wrap justify-center gap-x-6 gap-y-1">
+        <nav className="z-10 w-full text-2xl text-white not-last-of-type:border-t border-stone-700 pt-4 pb-2 flex flex-wrap justify-center gap-x-6 gap-y-1">
           <span className="font-bold text-[#d4af37] w-full mb-1">
             Öffnungszeiten
           </span>
