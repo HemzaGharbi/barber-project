@@ -4,16 +4,22 @@ import "./globals.css";
 
 export const metadata = {
   title: "Ost Style Friseur in Greiz",
-  description: "Willkommen bei Ost Style Friseur",
+  description: "Ost Style Friseur in Greiz",
   keywords: [
     "Friseur Greiz",
     "Ost Style Friseur",
     "Barber Greiz",
     "Haarschnitt Greiz",
     "Puschkinplatz Friseur",
+    "Barber shop",
   ],
   alternates: {
     canonical: "https://oststylefriseur.de",
+  },
+  icons: {
+    icon: "/images/icon.png",
+    shortcut: "/images/icon.png",
+    apple: "/images/icon.png",
   },
   openGraph: {
     title: "Ost Style Friseur in Greiz",
